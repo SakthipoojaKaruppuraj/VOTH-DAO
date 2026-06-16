@@ -1,0 +1,71 @@
+:root {
+  --espresso-darkest: #1c0f0a;
+  --espresso-dark: #2c1710;
+  --espresso-medium: #45261b;
+  --espresso-light: #613b2c;
+  
+  --cognac-dark: #702f15;
+  --cognac: #9e4624;
+  --cognac-light: #ba562e;
+  
+  --amber-dark: #ab6a05;
+  --amber: #d97706; /* Darker amber for high contrast on light backgrounds */
+  --amber-light: #f59e0b;
+  
+  --bg-main: #fcfaf8; /* Warm light linen background */
+  --bg-card: #ffffff; /* Clean white card backgrounds */
+  
+  --text-primary: #1c0f0a; /* Dark espresso primary text */
+  --text-secondary: #4a3830; /* Medium espresso secondary text */
+  --text-muted: #806b62; /* Muted warm gray-espresso text */
+  
+  --glass-bg: rgba(255, 255, 255, 0.75);
+  --glass-border: rgba(158, 70, 36, 0.16);
+  --glass-border-active: rgba(217, 119, 6, 0.35);
+  
+  --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: 'Playfair Display', Georgia, serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-main);
+  background-image: 
+    radial-gradient(circle at 10% 20%, rgba(158, 70, 36, 0.05) 0%, transparent 40%),
+    radial-gradient(circle at 90% 80%, rgba(217, 119, 6, 0.04) 0%, transparent 45%),
+    radial-gradient(circle at 50% 50%, rgba(252, 250, 248, 1) 0%, rgba(245, 239, 235, 1) 100%);
+  background-attachment: fixed;
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* Custom transitions and scrollbars */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-main);
+}
+::-webkit-scrollbar-thumb {
+  background: #e6deda;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--cognac);
+}
